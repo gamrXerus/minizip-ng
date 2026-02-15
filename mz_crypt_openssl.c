@@ -12,7 +12,9 @@
 #include "mz_crypt.h"
 
 #include <openssl/err.h>
+#if OPENSSL_VERSION_NUMBER < 0x30000000L
 #include <openssl/engine.h>
+#endif
 #include <openssl/rand.h>
 #include <openssl/sha.h>
 #include <openssl/aes.h>
